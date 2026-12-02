@@ -46,7 +46,7 @@ Acesse https://colab.research.google.com/ e entre com sua conta Google.
 
 **Etapa 2 — Abrir o notebook**
 
-Selecione a opção de carregar notebook e envie o arquivo `desafioKaggle.ipynb`.
+Selecione a opção de carregar notebook e envie o arquivo `ML_Kaggle_Grosselli_Fragas.ipynb`.
 
 **Etapa 3 — Enviar os arquivos de dados**
 
